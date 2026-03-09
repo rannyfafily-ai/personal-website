@@ -22,7 +22,7 @@ const projects: Project[] = [
     action: "I developed a responsive landing page using React and Tailwind CSS. I integrated Framer Motion for subtle psychological triggers (scroll animations) and implemented A/B testing blocks to track user engagement via Google Tag Manager.",
     result: "Following the launch, the conversion rate increased by 32% within 30 days. Lighthouse performance scores improved from 45 to 98, significantly reducing the cost-per-click (CPC) for their marketing campaigns.",
     technologies: ["React", "Tailwind CSS", "TypeScript", "Framer Motion", "GTM"],
-    image: "/public/saas-landing-page.png" 
+    image: "/saas-landing-page.png" 
   },
   {
     title: "MERN E-commerce Ecosystem",
@@ -32,7 +32,7 @@ const projects: Project[] = [
     action: "Using the MERN stack, I built a custom Node.js backend with JWT authentication. I integrated the Stripe API for secure global payments and utilized MongoDB to handle real-time inventory updates and order history tracking.",
     result: "The platform saw a 45% revenue increase in the first quarter. Automated inventory management reduced manual administrative tasks by 20 hours per week for the client.",
     technologies: ["Express", "React", "Node.js", "Stripe API"],
-    image: "/public/mern-ecommerce.png"
+    image: "/mern-ecommerce.png"
   },
   {
     title: "Revenue Analytics Dashboard",
@@ -42,7 +42,7 @@ const projects: Project[] = [
     action: "I utilized React and Chart.js to build the visualization layer. On the backend, I built a Node.js middleware that fetched and normalized data from multiple APIs, caching the results to ensure sub-second dashboard loading times.",
     result: "Decision-making speed improved by 25%. The automation of these reports saved the strategy team over 10 hours of manual data entry per week.",
     technologies: ["React", "Chart.js", "Node.js", "REST APIs", "PostgreSQL"],
-    image: "/public/revenue-analytics-dashboard.png"
+    image: "/revenue-analytics-dashboard.png"
   }
 ];
 
