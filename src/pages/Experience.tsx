@@ -4,7 +4,7 @@ const experiences = [
   {
     title: "Fullstack Developer",
     company: "Freelance / Projects",
-    duration: "2023 - Present",
+    duration: "2026 - Present",
     responsibilities: [
       "Architecting and deploying end-to-end web applications using React, Next.js, and Node.js.",
       "Developing RESTful APIs and integrating third-party services like Stripe for secure payment processing.",
@@ -14,9 +14,9 @@ const experiences = [
     isCurrent: true
   },
   {
-    title: "Marketing Manager",
-    company: "Previous Tech Firm / Agency",
-    duration: "2020 - 2023",
+    title: "Marketing Lead",
+    company: "Involve Asia",
+    duration: "2022 - 2025",
     responsibilities: [
       "Led digital transformation initiatives by collaborating with engineering teams to implement advanced tracking and analytics.",
       "Managed full-funnel marketing campaigns, achieving a significant increase in user acquisition and ROI.",

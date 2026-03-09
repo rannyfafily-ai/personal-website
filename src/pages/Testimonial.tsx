@@ -2,7 +2,6 @@
 
 import { useState } from "react"
 import { Card, CardContent } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
 import { Quote, Star, ChevronLeft, ChevronRight } from "lucide-react"
 
 interface Testimonial {
@@ -50,7 +49,6 @@ export default function TestimonialsSection() {
   // Show 3 cards on desktop, 1 on mobile
   const itemsPerSlide = 3
   const totalSlides = Math.ceil(testimonials.length / itemsPerSlide)
-  const hasCarousel = testimonials.length > 3
 
   const nextSlide = () => {
     setCurrentSlide((prev) => (prev === totalSlides - 1 ? 0 : prev + 1))

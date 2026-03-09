@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Mail, Linkedin, Github, Send, MapPin, MessageSquare } from "lucide-react"
+import { Mail, Linkedin, Github, Send, MessageSquare } from "lucide-react"
 
 const Contact = () => {
   const [formData, setFormData] = useState({
